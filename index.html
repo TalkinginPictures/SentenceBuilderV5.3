@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Visual Sentence Builder</title>
+  style.css
+</head>
+<body>
+  <div id="top-section">
+    <h1>Visual Sentence Builder</h1>
+    <div class="controls">
+      <input type="text" id="wordInput" placeholder="Type a word..." />
+      <button onclick="searchImages()">Search</button>
+      <button onclick="clearSentence()">Clear</button>
+      <button onclick="speakSentence()">Speak</button>
+      <button onclick="saveSentenceImage()">Save Sentence</button>
+    </div>
+  </div>
+
+  <div id="sentence-section">
+    <h2>Sentence:</h2>
+    <div id="sentence"></div>
+  </div>
+
+  <h2>Results:</h2>
+  <div id="results-container"></div>
+
+  <hr />
+
+  <div id="custom-upload">
+    <h3>Upload Custom Image</h3>
+    <input type="text" id="customWord" placeholder="Enter word for image" />
+    <input type="file" id="imageUpload" accept="image/*" />
+    <button onclick="uploadCustomImage()">Upload</button>
+  </div>
+
+  <!-- Load libraries and app script -->
+  https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js</script>
+  script.js</script>
+</body>
+</html>
